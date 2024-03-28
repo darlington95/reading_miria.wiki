@@ -1,0 +1,34 @@
+まず、[Miriaのぺーじ](https://shiosyakeyakini.info/miria_web/index.html)  
+[開発者向け](https://github.com/shiosyakeyakini-info/miria/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91#linux)のWikiを読む。
+Mac版をMacでビルドするには、  
+1. [MacOS](https://github.com/shiosyakeyakini-info/miria/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91#macos)のところに書いてある、[macOSにおけるFlutter SDKのインストール方法](https://docs.flutter.dev/get-started/install/macos/desktop?tab=download)に従いSDKをインストールする。  
+* 手順は飛ばさず真面目にやる。  
+* インストール先ディレクトリは、おすすめに従い ~/development とした。  
+* 私は、既に XcodeもVS Codeもインストール済みでしたがxcode-selectが古いことに気づくのに時間がかかった。(OS上げたら入れ直しみたい)  
+* SDKは、Intel Processor版とApple Silicon版があるようだが、(例えインストールのためだけでも)Use VS Code to Installでやると間違えない。  
+
+SDKの後は、開発者向けの[Windows](https://github.com/shiosyakeyakini-info/miria/wiki/%E9%96%8B%E7%99%BA%E8%80%85%E5%90%91%E3%81%91#windows)のところの手順を引用する。
+
+2. GitHubの[Miriaのリポジトリ](https://github.com/shiosyakeyakini-info/miria.git)をローカルにクローンする。  
+* SDKのインストールに使ったディレクトリでクローンして ~/development/miria ができた。  
+* プラグイン等を更新する  
+```
+cd miria
+flutter pub get
+```
+* ビルドする。  
+```
+flutter build windows
+```
+しかしこのままでは失敗する。何故なら私はMiriaの作者ではないから!!  
+3. 結局のところ自分のアプリとして設定し直さないとビルドが成功しないっぽい  
+* Xcodeのログイン設定を確認する。  
+私は図のような設定としました。(Apple Developper Programに課金していない個人です)  
+Manage Certificates...の中で + を押してApple Developmentを追加しました。  
+![スクリーンショット 2024-03-28 23 31 10](https://github.com/darlington95/reading_miria/assets/8266969/6289425a-0406-4041-9793-92fa2a3d727c)
+* Xcodeでサイン設定を変更  
+赤色で塗りつぶした部分は自分の情報に変更しました。
+この他にも触ったような、触らなかったような気も... 
+![スクリーンショット 2024-03-29 0 17 15](https://github.com/darlington95/reading_miria/assets/8266969/8763c6dd-e69e-46e2-9f8f-41c44bd9d86a)
+ 
+
