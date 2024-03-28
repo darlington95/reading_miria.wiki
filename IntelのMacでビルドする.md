@@ -28,10 +28,10 @@ Manage Certificates...の中で + を押してApple Developmentを追加しま�
 ![スクリーンショット 2024-03-28 23 31 10](https://github.com/darlington95/reading_miria/assets/8266969/6289425a-0406-4041-9793-92fa2a3d727c)
 * Xcodeでサイン設定を変更  
 赤色で塗りつぶした部分は自分の情報に変更しました。
-この他にも触ったような、触らなかったような気も... 
 ![スクリーンショット 2024-03-29 0 17 15](https://github.com/darlington95/reading_miria/assets/8266969/8763c6dd-e69e-46e2-9f8f-41c44bd9d86a)
    
-あぁこれだ!
+この他にも触ったような、触らなかったような気も...  
+あぁこれだ!  
 * [This application cannot tree shake icons fonts](https://stackoverflow.com/questions/72891323/why-the-xcode-build-parameter-no-tree-shake-icons-did-not-work)  
 追加した手順を覚えていないのです。+ をクリックして追加したのか、あるいは既にyesで存在したのをnoに変えたのか。
 ![スクリーンショット 2024-03-29 6 44 00](https://github.com/darlington95/reading_miria/assets/8266969/ca95947e-6b92-4e20-b71e-6938be70782d)
