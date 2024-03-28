@@ -11,17 +11,17 @@ SDKの後は、開発者向けの[Windows](https://github.com/shiosyakeyakini-in
 
 2. GitHubの[Miriaのリポジトリ](https://github.com/shiosyakeyakini-info/miria.git)をローカルにクローンする。  
 * SDKのインストールに使ったディレクトリでクローンして ~/development/miria ができた。  
-* プラグイン等を更新する  
+3. プラグイン等を更新する  
 ```
 cd miria
 flutter pub get
 ```
-* ビルドする。  
+4. ビルドする。  
 ```
 flutter build windows
 ```
 しかしこのままでは失敗する。何故なら私はMiriaの作者ではないから!!  
-3. 結局のところ自分のアプリとして設定し直さないとビルドが成功しないっぽい  
+5. 結局のところ自分のアプリとして設定し直さないとビルドが成功しないっぽい  
 * Xcodeのログイン設定を確認する。  
 私は図のような設定としました。(Apple Developper Programに課金していない個人です)  
 Manage Certificates...の中で + を押してApple Developmentを追加しました。  
