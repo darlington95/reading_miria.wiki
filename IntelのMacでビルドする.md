@@ -18,7 +18,7 @@ flutter pub get
 ```
 4. ビルドする。  
 ```
-flutter build windows
+flutter build macos
 ```
 しかしこのままでは失敗する。何故なら私はMiriaの作者ではないから!!  
 5. 結局のところ自分のアプリとして設定し直さないとビルドが成功しないっぽい  
