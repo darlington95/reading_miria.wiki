@@ -36,4 +36,6 @@ Manage Certificates...の中で + を押してApple Developmentを追加しま�
 追加した手順を覚えていないのです。+ をクリックして追加したのか、あるいは既にyesで存在したのをnoに変えたのか。
 ![スクリーンショット 2024-03-29 6 44 00](https://github.com/darlington95/reading_miria/assets/8266969/ca95947e-6b92-4e20-b71e-6938be70782d)
 
-
+と、ここまで書いて なんですが、デバッグビルドでは普通に使えてるんです。しかしリリースビルドではサーバに接続できないんです。  
+issues: [release buildだと通信できない #1](../../issues/1)  
+ま、私が外にリリースする予定はないので(Apple Developper Programに課金していないから)、そのままデバッグビルドで使い続ければ良い のかな。
