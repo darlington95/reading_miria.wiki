@@ -38,4 +38,16 @@ Manage Certificates...の中で + を押してApple Developmentを追加しま�
 
 と、ここまで書いて なんですが、デバッグビルドでは普通に使えてるんです。しかしリリースビルドではサーバに接続できないんです。  
 issues: [release buildだと通信できない #1](../issues/1)  
-ま、私が外にリリースする予定はないので(Apple Developper Programに課金していないから)、そのままデバッグビルドで使い続ければ良い のかな。
+ま、私が外にリリースする予定はないので(Apple Developper Programに課金していないから)、そのままデバッグビルドで使い続ければ良い のかな。  
+
+### Misskeyで情報をいただきまして、通信できるようになりました。
+
+XcodeでApp Sandbox (Release)のNetworkが無効になっていたのが原因でした。  
+miriaはクライアント機能だけなのでOutgoing  Connectionsにチェックを入れてリリースビルドしたところ、めでたく通信できました!!   
+4steriskさんありがとうございます。  
+![スクリーンショット 2024-03-30 0 25 51](https://github.com/darlington95/reading_miria/assets/8266969/b348efdd-0ab8-4a19-b479-ffc7ac8f2ab8)
+
+修正後は、こうです。  
+![スクリーンショット 2024-03-30 0 57 12](https://github.com/darlington95/reading_miria/assets/8266969/97888f23-27c8-48ba-b995-dffe17d4e5ee)
+
+公式情報は、[Configuring the macOS App Sandbox](https://developer.apple.com/documentation/xcode/configuring-the-macos-app-sandbox)
