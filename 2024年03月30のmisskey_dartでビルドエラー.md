@@ -1,7 +1,8 @@
 misskey_dartのorigin/masterが更新された(Date: Sat Mar 30 2024 12:34:38 GMT+0900)のでpullしてから、miriaをビルドしたらエラーが出ました。
 
 misskey_dartのコミットグラフで時系列を確認すると、  
-![misskey_dartのコミットグラフ](gitmap_tmp01.png)  
+![alt text](assets/2024年03月30のmisskey_dartでビルドエラー/gitmap_tmp01.png)
+
 workブランチはビルドOKだけどtmp01ブランチだとエラーです。  
 エラーメッセージは...
 
