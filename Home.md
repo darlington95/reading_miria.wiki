@@ -9,4 +9,6 @@ Welcome to the reading_miria wiki!
 
 しかし今度はmeta中の "ads"リストの中で "imageUrl"の先頭にタブ文字が入っているものがありまして：[[デバッガで追いまして#adsのimageUrlの先頭にタブ文字がある]]、FormatException例外catchしていまして、  
 imageUrlを処理しているmeta_response.g.dartを編集してプルリクエスト：[MetaResponseのadsのimageUrlをtrimして先頭がタブ文字なサーバに対応](https://github.com/shiosyakeyakini-info/misskey_dart/pull/56)したら、.g.dartは自動生成されるから編集せず、class UriConverterの@overrideを編集すると、教えていただきまして、  
-動作確認しようにも、実は昨日から急に[[Bad_state_No_elementが表示される]]ようになりまして、
+動作確認しようにも、実は昨日から急に  
+
+[[Bad_state_No_elementが表示される]]ようになりまして、
