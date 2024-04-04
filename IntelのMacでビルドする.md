@@ -51,3 +51,17 @@ miriaはクライアント機能だけなのでOutgoing  Connectionsにチェッ
 ![スクリーンショット 2024-03-30 0 57 12](https://github.com/darlington95/reading_miria/assets/8266969/97888f23-27c8-48ba-b995-dffe17d4e5ee)
 
 公式情報は、[Configuring the macOS App Sandbox](https://developer.apple.com/documentation/xcode/configuring-the-macos-app-sandbox)
+
+
+### MacOSをアップデートしたらxcode-select
+
+ある日突然 ビルド時に警告が出るようになり  
+warning: reexported library with install name .... couldn't be matched with any parent library and will be linked directly  
+とか  
+warning: 'objc_ownership' only applies to Objective-C object or block pointer types; type here is 'CVPixelBufferRef _Nullable' (aka 'struct __CVBuffer *')  
+とか  
+実はこれ、MacOSのマイナーなアップデートの後でした。上記にもありますが、対策は、  
+
+```
+sudo sh -c 'xcode-select -s /Applications/Xcode.app/Contents/Developer && xcodebuild -runFirstLaunch'
+```
