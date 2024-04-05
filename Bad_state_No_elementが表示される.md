@@ -2,11 +2,11 @@
 ![Bad state: No element](assets/Bad_state_No_element.png)  
 が表示されるようになりまして、(ウィンドウのサイズは変えています)  
 
-調べたところ、タイムラインを構成するためにtabSettingを基にaccountProviderを見に行って、ないよ! となっていました。
+調べたところ、タイムラインを構成するためにtabSettingを基にaccountProviderを見に行って、ないよ! となっていました。  
 ![alt text](assets/time_line_page__accountProvider.png)  
 ![alt text](assets/accountProvider__No_element.png)  
 
-TabSettingの読み込み側で確認すると、
+TabSettingの読み込み側で確認すると、  
 ![alt text](assets/TabSettingsRepository_load.png)  
 適宜ファイル保存して"host"を抽出
 ```
@@ -19,7 +19,7 @@ TabSettingの読み込み側で確認すると、
 "live-theater.net"
 "live-theater.net"
 ```
-Account読み込み側で確認すると、
+Account読み込み側で確認すると、  
 ![alt text](assets/AccountRepository_load.png)  
 適宜ファイル保存して"host"を抽出
 ```
