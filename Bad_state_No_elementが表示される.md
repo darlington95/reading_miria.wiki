@@ -37,4 +37,15 @@ Account読み込み側で確認すると、
 
 起動したところで、アカウントの無くなったタブを削除し、改めて2番目のサーバを追加して、そのタイムラインが表示できることを確認したが、  
 アプリを再起動すると、やはり、accountProviderにない状態になる。  
-* セキュアなストリングに保存できていないのか?
+* セキュアなストリングに保存できていないのか?  
+
+調べたところ、setStringSecure内でMacOSなのでprefs.writeで書きます。デバッグコンソールで確認すると、writeするときのvalueには2番目のサーバの部分が含まれています。  
+![alt text](assets/setStringSecure.png)  
+しかしreadの結果(下図のresult)は1番目のサーバの部分のみとなってしまいました。  
+![alt text](assets/getStringSecure.png)  
+試しに、setStringSecureの中でdeleteしてからwriteするように変更したところ、2番目のサーバの部分も保存されるようになりました。  
+![alt text](assets/delete_to_write.png)  
+どうやら、上書きするとダメで、消してから書けば大丈夫です。   
+
+他のユーザから報告が無いのでしたら、  
+うちの環境依存かもしれません。 (Intel MacOS 14.4.1ですが、これが原因ではないかもしれません)  
